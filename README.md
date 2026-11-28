@@ -11,7 +11,7 @@
 - Streaming host: [Sunshine](https://github.com/LizardByte/Sunshine).
 - Streaming client: [Moonlight](https://moonlight-stream.org/).
 - Remote networking: to be selected after local testing. **Current Tailscale for macOS requires Ventura 13 or later**, so it is not a ready-made option for this Monterey host.
-- A lightweight local companion dashboard (no game streaming is implemented by the dashboard itself).
+- A lightweight browser arcade with a playable Snake game, plus the setup dashboard. The arcade runs locally in the browser; it is not a remote PC game stream.
 
 ## Quick start
 
